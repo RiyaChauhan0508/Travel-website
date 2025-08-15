@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelling Agency</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <!-- font awesome link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <!-- font awesome link  -->
+
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <!--header section start-->  
+    
+    <header>
+        <div id="menu-bar" class="fas fa-bars"></div>
+        <a href="#" class="logo"><span>TRA</span>vel</a>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#book">Book</a>
+            <a href="#packages">Packages</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#review">Review</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="icon">
+            <i class="fas fa-search" id="search-btn"></i>
+            <i class="fas fa-user" id="login-btn"></i>
+        </div>
+
+        <form action="" class="search-bar-container">
+            <input type="search" id="search-bar" placeholder="Search here....">
+            <label for="search-bar" class="fas fa-search"></label>
+        </form>
+
+    </header>
+
+    <!--header section end--> 
+
+    <!-- login form container start -->
+
+    <div class="login-form-container">
+
+        <i class="fas fa-times" id="form-close"></i>
+
+        <form action="">
+            <h3>login</h3>
+            <input type="email" class="box" placeholder="enter your email">
+            <input type="password" class="box" placeholder="enter your password">
+            <input type="submit" value="login now" class="btn">
+            <input type="checkbox" id="remember">
+            <label for="remember">remember me</label>
+            <p>forget password? <a href="#">click here</a></p>
+            <p>don't have and account? <a href="#">register now</a></p>
+        </form>
+
+    </div>
+    <!-- login form container end -->
+    <!-- home section start -->
+    <section class="home" id="home">
+        <div class="content">
+            <h3>advanture is worthwhile</h3>
+            <p>Discover new places with us, who are looking forward to the adventure.</p>
+            <a href="#" class="btn">discover more</a>
+        </div>
+
+        <div class="controls">
+            <span class="vid-btn active" data-src="images/vid-3.mp4"></span>
+            <span class="vid-btn" data-src="images/vid-5.mp4"></span>
+            <span class="vid-btn" data-src="images/vid-1.mp4"></span>
+            <span class="vid-btn" data-src="images/vid-4.mp4"></span>
+            <span class="vid-btn" data-src="images/vid-2.mp4"></span>
+        </div>
+
+        <div class="video-container">
+            <video src="images/vid-3.mp4" id="video-slider" loop autoplay muted></video>
+        </div>
+    </section>
+    
+    <!-- home section end -->
+
+    <!-- book section start -->
+
+    <section class="book" id="book">
+        <h1 class="heading">
+            <span>b</span>
+            <span>o</span>
+            <span>o</span>
+            <span>k</span>
+            <span class="space"></span>
+            <span>n</span>
+            <span>o</span>
+            <span>w</span>
+        </h1>
+        <div class="row">
+            <div class="image">
+                <img src="images/book-img.svg" alt="">
+            </div>
+            <form action="">
+                <div class="inputBox">
+                    <h3>where to</h3>
+                    <input type="text" placeholder="place name">
+                </div>
+                <div class="inputBox">
+                    <h3>how many</h3>
+                    <input type="number" placeholder="number of guests">
+                </div>
+                <div class="inputBox">
+                    <h3>arrivals</h3>
+                    <input type="date">
+                </div>
+                <div class="inputBox">
+                    <h3>leaving</h3>
+                    <input type="date">
+                </div>
+                <input type="submit" class="btn" value="book now">
+            </form>
+        </div>
+   </section>
+
+    <!-- book section end -->
+
+    <!-- package section start -->
+
+    <section class="packages" id="packages">
+        <h1 class="heading">
+            <span>p</span>
+            <span>a</span>
+            <span>c</span>
+            <span>k</span>
+            <span>a</span>
+            <span>g</span>
+            <span>e</span>
+            <span>s</span>
+        </h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="images/p-4.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i>paris</h3>
+                    <p>Paris, France's capital, is a major European city and a global center for art, fashion, gastronomy and culture</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="price">Rs 8500.00 <span>Rs 10000.00</span></div>
+                    <a href="#book" class="btn">book now</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/p-6.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i>egypt</h3>
+                    <p>Egypt, a country linking northeast Africa with the Middle East, dates to the time of the pharaohs. Millennia-old monuments sit along the fertile Nile River Valley, including Giza's colossal Pyramids and Great Sphinx as well as Luxor's hieroglyph-lined Karnak Temple and Valley of the Kings tombs </p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="price">Rs 9800.00 <span>Rs 11500.00</span></div>
+                    <a href="#book" class="btn">book now</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/n-1.png" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i>india</h3>
+                    <p>India is a popular tourist destination that welcomes millions of visitors annually. While the country is generally safe for tourists</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="price">Rs 9500.00 <span>Rs 11000.00</span></div>
+                    <a href="#book" class="btn">book now</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/p-3.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i>hawaii</h3>
+                    <p>Hawaii is an island state in the Western United States, about 2,000 miles from the U.S. mainland in the Pacific Ocea </p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <div class="price">Rs 7900.00 <span>Rs 9000.00</span></div>
+                    <a href="#book" class="btn">book now</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/p-1.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i>mumbai</h3>
+                    <p>Mumbai (formerly called Bombay) is a densely populated city on India's west coast. A financial center, it's India's largest city. </p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="price">Rs 10000.00 <span>Rs 12500.00</span></div>
+                    <a href="#book" class="btn">book now</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/p-5.jpg" alt="">
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i>tokyo</h3>
+                    <p>Tokyo, Japan's busy capital, mixes the ultramodern and the traditional, from neon-lit skyscrapers to historic temples. </p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="price">Rs 9000.00 <span>Rs 12000.00</span></div>
+                    <a href="#book" class="btn">book now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- package section end -->
+
+    <!-- services section start -->
+
+    <section class="services" id="services">
+        <h1 class="heading">
+            <span>s</span>
+            <span>e</span>
+            <span>r</span>
+            <span>v</span>
+            <span>i</span>
+            <span>c</span>
+            <span>e</span>
+            <span>s</span>
+        </h1>
+        <div class="box-container">
+            <div class="box">
+                <i class="fas fa-hotel"></i>
+                <h3>affordable hotels</h3>
+                <p>designed to provide a safe, clean place to stay, with compact rooms that have a bed, clean sheets, bathroom, and basic furniture like a table and a clothes hanger. Extras like toiletries are sometimes provided as well.</p>
+            </div>
+            <div class="box">
+                <i class="fas fa-utensils"></i>
+                <h3>food and drinks</h3>
+                <p>Discover the must-try dishes that locals cherish, from mouthwatering street food to exquisite delicacies. Our recommendations go beyond the ordinary, guiding you to hidden gems where authenticity meets innovation.</p>
+            </div>
+            <div class="box">
+                <i class="fas fa-bullhorn"></i>
+                <h3>safty guide</h3>
+                <p>At Travel,  we are committed to ensuring that your journey is not only memorable but also safe and secure. Our Safety Guide is designed to empower you with the information and tips you need for a worry-free travel experience.</p>
+            </div>
+            <div class="box">
+                <i class="fas fa-globe-asia"></i>
+                <h3>around the world</h3>
+                <p>Here, we invite you to embark on a journey that transcends borders and spans continents. Our "Around the World" experiences are curated to ignite your wanderlust, offering a seamless blend of diverse cultures, breathtaking landscapes, and unforgettable adventures.</p>
+            </div>
+            <div class="box">
+                <i class="fas fa-plane"></i>
+                <h3>faster travel</h3>
+                <p>At Travel, we understand that time is of the essence, and your desire to explore should not be hindered by lengthy waits and slow-paced travel. Introducing our "Faster Travel" services—a collection of expedited options designed to optimize your journey, ensuring you make the most of every moment.</p>
+            </div>
+            <div class="box">
+                <i class="fas fa-hiking"></i>
+                <h3>adventure</h3>
+                <p>Dare to Discover: Unleash Your Adventurous Spirit
+                    At Travel, we believe that the best stories begin with bold exploration. Our Adventure Collection is tailored for those who seek excitement, adrenaline, and the thrill of the unknown. From soaring mountain peaks to untamed wilderness, we invite you to embrace the call of adventure and create memories that will last a lifetime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- services section end -->
+
+    <!-- gallery section start -->
+
+    <section class="gallery" id="gallery">
+        <h1 class="heading">
+            <span>g</span>
+            <span>a</span>
+            <span>l</span>
+            <span>l</span>
+            <span>e</span>
+            <span>r</span>
+            <span>y</span>
+        </h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="images/g-1.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Journey to the Rose-Red City: Uncover the mysteries of Petra, an archaeological wonder carved into the rose-red cliffs of southern Jordan.</p>
+                    <a href="#" class="btn">See More</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-2.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Maldives, a mesmerizing tropical haven scattered across the Indian Ocean. This idyllic archipelago luxurious overwater accommodations.</p>
+                    <a href="#" class="btn">See More</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-3.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Majestic Machu Picchu (Peru): Explore the ancient Incan citadel nestled in the Andes</p>
+                    <a href="#" class="btn">See More</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-4.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>timeless beauty of Kyoto, where traditional temples, picturesque gardens create an exquisite blend of past and present.</p>
+                    <a href="#" class="btn">See More</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-5.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>the allure of Bora Bora, a South Pacific paradise renowned for its overwater bungalows, vibrant coral reefs</p>
+                    <a href="#" class="btn">See More</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-6.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>the sun-kissed charm of Goa's beaches, where golden sands meet the Arabian Sea, offering a perfect blend of vibrant energy</p>
+                    <a href="#" class="btn">See More</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-7.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Soar above the otherworldly landscapes of Cappadocia in a hot air balloon enchanting backdrop for an unforgettable aerial adventure.</p>
+                    <a href="#" class="btn">See More</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-8.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>Experience nature in its purest form at our tented accommodation, where comfort meets adventure</p>
+                    <a href="#" class="btn">See More</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/g-9.jpg" alt="">
+                <div class="content">
+                    <h3>amazing places</h3>
+                    <p>the timeless wonders of Giza, where the iconic pyramids rise majestically against the desert horizon</p>
+                    <a href="#" class="btn">See More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- gallery section end -->
+    <!-- review section start -->
+
+    <section class="review" id="review">
+        <h1 class="heading">
+            <span>r</span>
+            <span>e</span>
+            <span>v</span>
+            <span>i</span>
+            <span>e</span>
+            <span>w</span>
+        </h1>
+        <div class="swiper-container review-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="box">
+                        <img src="images/Jack.png" alt="">
+                        <h3>john doe</h3>
+                        <p>Travel.com is my go-to for reliable bookings. The extensive property options and flexible cancellation policies give me peace of mind, making it a trustworthy companion for my travels.</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="box">
+                        <img src="images/megan.png" alt="">
+                        <h3>Sarah</h3>
+                        <p>They made my trip planning a breeze with its user-friendly interface. However, a small glitch on the mobile app was a hiccup in an otherwise smooth experience.</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="box">
+                        <img src="images/simon.png" alt="">
+                        <h3>Ayan</h3>
+                        <p>I am very happy and satisfied with the services.They gave me a taste of local life with unique stays. From a treehouse in Bali to an artist's loft in Paris, it made my travels unforgettable, offering a truly authentic experience.</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="box">
+                        <img src="images/tom.png" alt="">
+                        <h3>Tom</h3>
+                        <p>Travel is a treasure trove of reviews. It helped me find hidden gems, but the sheer volume of information can be overwhelming. Simplifying the booking process would enhance the overall experience.</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- review section end -->
+
+    <!-- contact section start -->
+
+    <section class="contact" id="contact">
+        <h1 class="heading">
+            <span>c</span>
+            <span>o</span>
+            <span>n</span>
+            <span>t</span>
+            <span>a</span>
+            <span>c</span>
+            <span>t</span>
+        </h1>
+         <div class="row">
+             <div class="image">
+                 <img src="images/contact-img.svg" alt="">
+             </div>
+             <form action="">
+                 <div class="inputBox">
+                     <input type="text" placeholder="name">
+                     <input type="email" placeholder="email">
+                 </div>
+                 <div class="inputBox">
+                    <input type="number" placeholder="number">
+                    <input type="text" placeholder="subject">
+                </div>
+                <textarea name="" id="" cols="30" rows="10" placeholder="message"></textarea>
+                <input type="submit" class="btn" value="send message">
+             </form>
+         </div>
+    </section>
+
+    <!-- contact section end -->
+
+    <!-- brand section start -->
+
+   
+    <!-- brand section end -->
+
+    <!-- footer section start -->
+
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>about me</h3>
+                <p>Welcome to our travel haven, your virtual gateway to extraordinary adventures. Discover seamless planning, curated itineraries, and a world of possibilities at your fingertips. Your journey begins here, where every click unveils a new destination and every trip is an experience tailored just for you</p>  
+            </div>
+            <div class="box">
+                <h3>branch location</h3>
+                <a href="#"><i class="fas fa-location-arrow"></i>USA</a>
+                <a href="#"><i class="fas fa-location-arrow"></i>Japan</a>
+                <a href="#"><i class="fas fa-location-arrow"></i>France</a>
+                <a href="#"><i class="fas fa-location-arrow"></i>India</a>
+            </div>
+            <div class="box">
+                <h3>quick link</h3>
+                <a href="#home">home</a>
+                <a href="#book">book</a>
+                <a href="#packages">packages</a>
+                <a href="#services">services</a>
+                <a href="#gallery">gallery</a>
+                <a href="#review">review</a>
+                <a href="#contact">contact</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#"><i class="fab fa-facebook-f"></i> facebook</a>
+                <a href="#"><i class="fab fa-instagram"></i>instagram</a>
+                <a href="#"><i class="fab fa-twitter"></i>twitter</a>
+                <a href="#"><i class="fab fa-linkedin-in"></i>linkedin</a>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- footer section end -->
+
+
+
+
+
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <!-- custom js link -->
+    <script src="js/script.js"></script>
+</body>
+</html>
